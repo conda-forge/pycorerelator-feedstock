@@ -1,5 +1,5 @@
 {% set name = "pycorerelator" %}
-{% set version = "1.0.4" %}
+{% set version = "1.0.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pycorerelator-{{ version }}.tar.gz
-  sha256: 3daea6686980e27d6406a400d175ca6f823aacf370d9f0a1c0d9728b4b032131
+  sha256: e85abf271b329cb3f611245cadec2708d3bfd92e79fd040798c91fa9e809d550
 
 build:
   noarch: python
